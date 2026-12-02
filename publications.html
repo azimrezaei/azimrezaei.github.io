@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Publications — Azim Rezaei</title>
-<meta name="description" content="Complete publication record of Azim Rezaei: AAAI-26, IEEE CogMI, IEEE VTC2026-Fall, IEEE ICMI, ICITST, and manuscripts under review at IEEE Transactions on Big Data.">
+<meta name="description" content="Publications of Azim Rezaei: 3D perception, parameter-efficient multi-modal learning, privacy-preserving vision-language systems, agentic LLMs and network traffic prediction (AAAI-26, IEEE Transactions on Big Data, IEEE VTC, IEEE CogMI), with method diagrams.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
@@ -34,7 +34,7 @@
   <div class="wrap narrow">
     <p class="eyebrow">Publications</p>
     <h1>Peer-reviewed work</h1>
-    <p class="lede">Eight published papers and preprints across 3D perception, parameter-efficient multi-modal learning, agentic LLM systems and applied machine learning, plus three manuscripts under review. Author names in <span style="border-bottom:1.5px solid var(--accent)">bold</span> indicate my contribution.</p>
+    <p class="lede">Ten published papers and preprints across 3D perception, parameter-efficient multi-modal learning, privacy-preserving vision-language and agentic LLM systems, and network traffic prediction, plus four manuscripts under review. Most entries include a diagram of the method. Author names in <span style="border-bottom:1.5px solid var(--accent)">bold</span> indicate my contribution.</p>
     <div class="btns">
       <a class="btn primary" href="https://scholar.google.com/citations?user=DW1fpjkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
       <a class="btn" href="files/Azim_Rezaei_CV.pdf">CV (PDF)</a>
@@ -45,10 +45,23 @@
 <section>
   <div class="wrap">
     <div class="section-head">
-      <h2>Under Review/Revision</h2>
+      <h2>Under review</h2>
     </div>
 
     <ul class="pub-list">
+      <li class="pub">
+        <div class="pub-year"><span class="status-year">In review</span></div>
+        <div class="pub-body">
+          <h3>LGAD-3D: Image-Only 3D Gaussian Reconstruction with an Explicit RGB-to-Beam Map</h3>
+          <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak</p>
+          <p class="venue">Under review, 2027</p>
+          <p class="abstract">Accurate 3D driving-scene reconstruction needs reliable geometry, yet LiDAR is absent from many production vehicles, and existing image-based reconstruction methods concentrate on visual fidelity without recovering sensor-specific LiDAR measurements. LGAD-3D (LiDAR Guided Attention Distillation) is a camera-only 3D Gaussian reconstruction framework that transfers LiDAR-derived geometric knowledge from a teacher to a student through encoder-level distillation and geometry-aware attention alignment. LiDAR supervises training only; inference uses six calibrated surround-view images. Explicit RGB-to-beam correspondences, at patch or pixel level, let one Gaussian scene support novel-view synthesis, metric depth estimation and synthetic LiDAR generation, and are evaluated separately from visual quality. Experiments are on nuScenes.</p>
+          <div class="pub-links">
+            <span class="chip status">Under review</span>
+          </div>
+        </div>
+      </li>
+
       <li class="pub">
         <div class="pub-year"><span class="status-year">In review</span></div>
         <div class="pub-body">
@@ -63,15 +76,15 @@
       </li>
 
       <li class="pub">
-        <div class="pub-year"><span class="status-year revision">In revision</span></div>
+        <div class="pub-year"><span class="status-year">In review</span></div>
         <div class="pub-body">
-          <h3>Adaptive Prompt Learning for Privacy-Preserving via Vision-Language Models</h3>
-          <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mahboobeh Haghparast, Ahmad Patooghy, Mehdi Sookhak</p>
-          <p class="venue">IEEE Transactions on Big Data (under revision)</p>
-          <p class="abstract">Roadside cameras in intelligent transportation systems capture scenes containing personally identifiable information, and common mitigations such as blurring and masking remain vulnerable to reconstruction attacks while degrading semantic utility. Existing image-to-text frameworks address this trade-off only partially, since they depend on fixed expert modules and static, manually curated prompt sets that do not generalize across real-world traffic scenes. This paper proposes Adaptive Prompt Learning (APL), which generates textual descriptions of traffic scenes through three complementary feature branches: global-invariant features, instance-dependent features, and fine-grained evidence features for spatially precise evidentiary extraction. Descriptions are iteratively refined against a DMV-aligned scenario bank through a rule-based engine, enabling interpretable and legally transparent violation detection without exposing raw visual data. Code, scenario definitions and experimental configurations are publicly released.</p>
+          <h3>OCTA: Occlusion-Conditioned Long-Term Attention for Persistent Object Perception</h3>
+          <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak, Danial Zareei</p>
+          <p class="venue">Under review at AAAI-27</p>
+          <p class="abstract">Occlusion is a critical challenge for autonomous-driving perception, especially when a pedestrian or vehicle becomes fully unobservable for an extended period. OCTA, an Occlusion-Conditioned Temporal Attention framework, keeps an object-specific episodic memory of reliable past observations (appearance features, position, velocity, confidence, visibility and time) and writes to it only when an observation is trustworthy. Its temporal search range adapts to visibility, using short-term context for visible objects and longer history during severe occlusion. Candidate memories are ranked by feature similarity, spatial consistency, motion compatibility, observation quality and age, and retrieved with sparse top-k attention, so the current object state can be fused with the most relevant history and a predicted motion to keep the object persistent.</p>
           <div class="pub-links">
-            <span class="chip status revision">Under revision</span>
-            <span class="chip">NSF &amp; USDOT supported</span>
+            <span class="chip status">Under review</span>
+            <a class="chip" href="https://github.com/azim015/OCTA-Occlusion" target="_blank" rel="noopener noreferrer">Code</a>
           </div>
         </div>
       </li>
@@ -104,11 +117,28 @@
         <div class="pub-body">
           <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/42270" target="_blank" rel="noopener noreferrer">PEFT-DML: Parameter-Efficient Fine-Tuning Deep Metric Learning for Robust Multi-Modal 3D Object Detection in Autonomous Driving</a></h3>
           <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak</p>
-          <p class="venue">The 40th Annual AAAI Conference on Artificial Intelligence, 2026</p>
-          <p class="abstract">PEFT-DML is a parameter-efficient deep metric learning framework for robust multi-modal 3D object detection. Unlike conventional models that assume fixed sensor availability, it maps diverse modalities — LiDAR, radar, camera, IMU and GNSS — into a shared latent space, enabling reliable detection under sensor dropout and for unseen modality–class combinations. Integrating Low-Rank Adaptation (LoRA) and adapter layers delivers substantial training efficiency while improving robustness to fast motion, weather variability and domain shift. Experiments on nuScenes demonstrate superior accuracy.</p>
+          <p class="venue">The 40th Annual AAAI Conference on Artificial Intelligence, 2026 · Student Abstract</p>
+          <figure class="pub-fig"><img src="images/pubs/PEFT_DML.png" width="3360" height="1640" loading="lazy" decoding="async" alt="PEFT-DML method diagram: sensor inputs go through modality encoders (frozen backbones with LoRA and adapters) into a shared embedding, then sensor fusion with cross-attention and gating and a 3D detection head, trained with a joint objective of detection loss, triplet alignment and temporal consistency."><figcaption><b>Method.</b> LoRA and lightweight adapters sit on frozen sensor encoders. Triplet metric learning aligns the sensor representations in a shared embedding space, and cross-attention with gating fuses whichever inputs are available, so the detection head can still predict 3D boxes and classes when some sensors are missing.</figcaption></figure>
+          <p class="abstract">PEFT-DML is a parameter-efficient deep metric learning framework for robust multi-modal 3D object detection. Unlike conventional models that assume fixed sensor availability, it maps diverse modalities (LiDAR, radar, camera, IMU and GNSS) into a shared latent space, enabling reliable detection under sensor dropout and for unseen modality–class combinations. Integrating Low-Rank Adaptation (LoRA) and adapter layers delivers substantial training efficiency while improving robustness to fast motion, weather variability and domain shift. Experiments on nuScenes demonstrate superior accuracy.</p>
           <div class="pub-links">
             <span class="chip badge">Top 11% · invited to the AAAI-26 Three-Minute Presentation Contest</span>
             <a class="chip" href="https://ojs.aaai.org/index.php/AAAI/article/view/42270" target="_blank" rel="noopener noreferrer">AAAI Proceedings</a>
+            <a class="chip" href="https://arxiv.org/abs/2512.00060" target="_blank" rel="noopener noreferrer">arXiv:2512.00060</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-year">IEEE TBD</div>
+        <div class="pub-body">
+          <h3><a href="https://doi.org/10.1109/TBDATA.2026.3758149" target="_blank" rel="noopener noreferrer">Adaptive Prompt Learning for Privacy-Preserving via Vision-Language Models</a></h3>
+          <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mahboobeh Haghparast, Ahmad Patooghy, Mehdi Sookhak</p>
+          <p class="venue">IEEE Transactions on Big Data, 2026</p>
+          <figure class="pub-fig"><img src="images/pubs/APL.png" width="3360" height="1640" loading="lazy" decoding="async" alt="APL method diagram: a roadside image goes through adaptive CLIP prompts (frozen CLIP with cross-attention) to evidence extraction, then scenario matching against a DMV scenario bank and a rule engine that outputs violation, no violation or insufficient evidence, with a gap-conditioned prompt refinement loop."><figcaption><b>Method.</b> Adaptive CLIP prompts extract rule-relevant evidence from roadside images. A DMV scenario bank identifies missing evidence and guides further prompting, and the rule engine then reports a violation, no violation, or insufficient evidence for each scenario.</figcaption></figure>
+          <p class="abstract">Roadside cameras in intelligent transportation systems capture scenes containing personally identifiable information, and common mitigations such as blurring and masking remain vulnerable to reconstruction attacks while degrading semantic utility. Existing image-to-text frameworks address this trade-off only partially, since they depend on fixed expert modules and static, manually curated prompt sets that do not generalize across real-world traffic scenes. This paper proposes Adaptive Prompt Learning (APL), which generates textual descriptions of traffic scenes through three complementary feature branches: global-invariant features, instance-dependent features, and fine-grained evidence features for spatially precise evidentiary extraction. Descriptions are iteratively refined against a DMV-aligned scenario bank through a rule-based engine, enabling interpretable and legally transparent violation detection without exposing raw visual data. Code, scenario definitions and experimental configurations are publicly released.</p>
+          <div class="pub-links">
+            <a class="chip" href="https://doi.org/10.1109/TBDATA.2026.3758149" target="_blank" rel="noopener noreferrer">DOI 10.1109/TBDATA.2026.3758149</a>
+            <span class="chip">NSF &amp; USDOT supported</span>
           </div>
         </div>
       </li>
@@ -119,6 +149,7 @@
           <h3><a href="https://arxiv.org/abs/2606.28274" target="_blank" rel="noopener noreferrer">Parameter-Efficient Hybrid Transformer (PEHT) for Network Traffic Prediction via Dynamic Urban Congestion Integration</a></h3>
           <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak, Mahboobeh Haghparast</p>
           <p class="venue">IEEE 104th Vehicular Technology Conference (VTC2026-Fall), 2026</p>
+          <figure class="pub-fig"><img src="images/pubs/PEHT.png" width="3360" height="1640" loading="lazy" decoding="async" alt="PEHT pipeline: Milan grid data, virtual base stations, LoRA encoder, feature fusion with urban mobility and congestion context, and a masked decoder that forecasts traffic."><figcaption><b>Method.</b> Nearby grid cells are grouped into virtual base stations, and a LoRA-adapted Transformer encodes their traffic history. The decoder combines that representation with urban mobility and congestion data to forecast future cellular demand for each virtual station.</figcaption></figure>
           <p class="abstract">Accurate network traffic prediction underpins resource allocation in dense urban cellular environments, but city dynamics make it hard. PEHT separates primary network communication features from secondary city-traffic features and applies Low-Rank Adaptation within the Transformer encoder, sharply reducing trainable parameters while maintaining predictive accuracy. A multi-modal fusion strategy injects external traffic features at the decoder. Experiments on the Telecom Italia Milan dataset and multiple synthetic congestion scenarios show PEHT outperforming state-of-the-art models on RMSE, MAE and R².</p>
           <div class="pub-links">
             <a class="chip" href="https://arxiv.org/abs/2606.28274" target="_blank" rel="noopener noreferrer">arXiv:2606.28274</a>
@@ -132,10 +163,27 @@
           <h3><a href="https://arxiv.org/abs/2607.22654" target="_blank" rel="noopener noreferrer">MINT-V2X: A Mobility-Integrated Network Trajectory Dataset for Predictive Resource Management</a></h3>
           <p class="authors">Abdullah Anjum, <span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak</p>
           <p class="venue">IEEE 104th Vehicular Technology Conference (VTC2026-Fall), 2026</p>
+          <figure class="pub-fig"><img src="images/pubs/MINT_V2X.png" width="3360" height="1640" loading="lazy" decoding="async" alt="MINT-V2X pipeline: OpenStreetMap road geometry feeds coupled SUMO, Veins/TraCI and OMNeT++/Simu5G simulation, a 10 Hz vehicle logger, preprocessing, and the final dataset."><figcaption><b>Method.</b> SUMO and OMNeT++/Simu5G are linked through Veins and TraCI so that vehicle motion and wireless communication run on the same timeline. The resulting 10 Hz dataset pairs each vehicle&rsquo;s trajectory with metrics such as link quality, packet delivery and roadside-unit association.</figcaption></figure>
           <p class="abstract">V2X research needs datasets that pair vehicle trajectories with realistic wireless network parameters, but public datasets almost always provide one or the other rather than an integrated view. MINT-V2X closes that gap by coupling SUMO traffic dynamics with OMNeT++/Simu5G network simulation, validated through 14 standardized tests drawn from 3GPP Release 14 (C-V2X), ETSI standards and Shannon capacity theory. The release contains 9.87 million synchronized data points from 1,386 vehicles and 15 roadside units across three hours of urban traffic simulation, with strong network-metric correlations (CQI–SINR 0.993, SINR–PDR 0.946). An RSU load-prediction case study shows that trajectory data yields better predictive performance than network-history-only baselines. The dataset, experiments and full SUMO configurations are released publicly.</p>
           <div class="pub-links">
             <a class="chip" href="https://arxiv.org/abs/2607.22654" target="_blank" rel="noopener noreferrer">arXiv:2607.22654</a>
+            <a class="chip" href="https://doi.org/10.1109/VTC2026-FALL68024.2026.11758350" target="_blank" rel="noopener noreferrer">DOI</a>
             <span class="chip metric">Dataset &amp; benchmark</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-year">arXiv</div>
+        <div class="pub-body">
+          <h3><a href="https://arxiv.org/abs/2610.27026" target="_blank" rel="noopener noreferrer">BR-MoE: Budgeted Semantic Release for Privacy-Preserving Traffic Analytics</a></h3>
+          <p class="authors"><span class="me">Abdolazim Rezaei</span></p>
+          <p class="venue">arXiv preprint arXiv:2610.27026, 2026</p>
+          <figure class="pub-fig"><img src="images/pubs/BR_MoE.png" width="3360" height="1640" loading="lazy" decoding="async" alt="BR-MoE diagram: private video clips go through four scene experts to bounded statistics and a Laplace mechanism, with a PPO controller and hard budget filter, a sanitized cache, and a grounded report."><figcaption><b>Method.</b> Four scene experts turn isolated clips into bounded statistics. A reinforcement learning controller chooses what to release, and a filter enforces a cumulative privacy budget. Fresh estimates get calibrated Laplace noise, while earlier estimates can be reused from a sanitized cache without spending more budget.</figcaption></figure>
+          <p class="abstract">This paper extends the RL-MoE framework for privacy-preserving traffic-camera descriptions to a setting it did not cover: repeated releases under a fixed privacy budget. Four scene experts process isolated video chunks and map their outputs to a bounded semantic schema; a reinforcement learning controller chooses which summaries to release and how much budget to spend, while a separate privacy filter enforces the total budget and calibrated noise is added before text is generated. Under chunk-isolation and bounded-event assumptions, the full release transcript satisfies an event-level differential privacy bound, and previously released summaries can be reused without spending more budget. The paper also defines an evaluation protocol covering utility, privacy attacks, freshness and cost. The contribution is a task-aware release interface with auditable privacy accounting rather than a claim of empirical gains.</p>
+          <div class="pub-links">
+            <a class="chip" href="https://arxiv.org/abs/2610.27026" target="_blank" rel="noopener noreferrer">arXiv:2610.27026</a>
+            <span class="chip metric">Single author</span>
           </div>
         </div>
       </li>
@@ -156,10 +204,12 @@
           <h3><a href="https://ieeexplore.ieee.org/abstract/document/11417039" target="_blank" rel="noopener noreferrer">RL-MoE: An Image-Based Privacy Preserving Approach In Intelligent Transportation System</a></h3>
           <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak, Mahboobeh Haghparast</p>
           <p class="venue">2025 IEEE 7th International Conference on Cognitive Machine Intelligence (CogMI), pp. 93–102</p>
+          <figure class="pub-fig"><img src="images/pubs/RL_MoE.png" width="3360" height="1640" loading="lazy" decoding="async" alt="RL-MoE diagram: a camera image goes to four vision-language experts (traffic flow, road signs, pedestrians, environment), image-conditioned expert weights, an RL text refinement editor trained with a relevance, coverage and brevity reward, and a scene description output."><figcaption><b>Method.</b> Four vision-language experts describe traffic flow, road signs, pedestrians and the environment. A feed-forward network assigns expert weights from the image, and a REINFORCE-trained editor uses those weights to compose a single traffic description, with rewards for relevance, coverage and brevity.</figcaption></figure>
           <p class="abstract">Vehicular computing enables real-time data collection for traffic flow, mobility and safety, but the proliferation of roadside cameras and IoT devices raises serious privacy concerns. RL-MoE combines Reinforcement Learning with a Mixture of Experts model: instead of transmitting raw images, it extracts textual descriptions from camera feeds. The MoE component uses specialized experts to generate summaries from structured prompts while the RL module optimizes those descriptions for accuracy and relevance, with explainability methods included for transparency. Results show effective privacy protection, improved transmission efficiency and support for compliance with privacy standards.</p>
           <div class="pub-links">
             <span class="chip badge">Best Conference Paper candidate · 7th IEEE CogMI 2025</span>
             <a class="chip" href="https://ieeexplore.ieee.org/abstract/document/11417039" target="_blank" rel="noopener noreferrer">IEEE Xplore</a>
+            <a class="chip" href="https://arxiv.org/abs/2508.09186" target="_blank" rel="noopener noreferrer">arXiv:2508.09186</a>
           </div>
         </div>
       </li>
@@ -170,6 +220,7 @@
           <h3><a href="https://arxiv.org/abs/2507.13511" target="_blank" rel="noopener noreferrer">GraphTrafficGPT: Enhancing Traffic Management through Graph-Based AI Agent Coordination</a></h3>
           <p class="authors">Nabil Abdelaziz Ferhat Taleb, <span class="me">Abdolazim Rezaei</span>, Raj Atulkumar Patel, Mehdi Sookhak</p>
           <p class="venue">arXiv preprint arXiv:2507.13511, 2025</p>
+          <figure class="pub-fig"><img src="images/pubs/GraphTrafficGPT.png" width="3360" height="1640" loading="lazy" decoding="async" alt="GraphTrafficGPT diagram: a traffic query goes to a Brain Agent that builds a dependency graph (retrieve data, analyze volume, simulate timing) and combines the outputs into one integrated response."><figcaption><b>Method.</b> A Brain Agent breaks a traffic query into tasks and places them in a dependency graph. Specialized agents run independent tasks in parallel and start dependent tasks when their prerequisites finish; the results are then combined into one response.</figcaption></figure>
           <p class="abstract">LLM-based traffic management systems such as TrafficGPT rely on chain-based architectures that process tasks sequentially, reload context at each step and handle one query at a time. GraphTrafficGPT restructures this around a directed acyclic graph: tasks become nodes, dependencies become edges, and independent tasks execute in parallel. A centralized Brain Agent handles query decomposition, dependency analysis and agent coordination, dispatching to six specialized agents covering data retrieval, traffic analysis, visualization, SUMO-based simulation, workflow optimization and general queries. Against the original TrafficGPT, the architecture reduced token consumption by 50.2%, improved average response latency by 19.0%, and supported simultaneous multi-query execution with efficiency gains up to 23.0%, though simple visualization tasks, where graph-construction overhead exceeds the parallelization benefit, saw latency increases of 36–40%.</p>
           <div class="pub-links">
             <a class="chip" href="https://arxiv.org/abs/2507.13511" target="_blank" rel="noopener noreferrer">arXiv:2507.13511</a>
@@ -180,9 +231,10 @@
       <li class="pub">
         <div class="pub-year">arXiv</div>
         <div class="pub-body">
-          <h3><a href="https://arxiv.org/abs/2506.15854" target="_blank" rel="noopener noreferrer">Privacy-Preserving in Connected and Autonomous Vehicles Through Vision-to-Text Transformation</a></h3>
+          <h3><a href="https://arxiv.org/abs/2506.15854" target="_blank" rel="noopener noreferrer">Privacy-Preserving in Connected and Autonomous Vehicles Through Vision to Text Transformation</a></h3>
           <p class="authors"><span class="me">Abdolazim Rezaei</span>, Mehdi Sookhak, Ahmad Patooghy, Shahab S. Band, Amir Mosavi</p>
-          <p class="venue">arXiv preprint arXiv:2506.15854, 2025</p>
+          <p class="venue">arXiv preprint arXiv:2506.15854, 2025 (revised 2026)</p>
+          <figure class="pub-fig"><img src="images/pubs/CAV_vision_to_text.png" width="3360" height="1640" loading="lazy" decoding="async" alt="CAV vision-to-text diagram: a roadside image is described by a vision-language model, a PPO agent selects progressively finer prompts using a reward and retrieved feedback, and after three rounds the refined text goes to cloud analytics."><figcaption><b>Method.</b> A vision-language model turns roadside images into scene descriptions. A PPO agent selects progressively more specific prompts over three rounds, guided by semantic relevance, a penalty for retaining reconstructable visual detail, and retrieval-augmented feedback. The refined text is sent to the cloud for transportation analysis.</figcaption></figure>
           <p class="abstract">Connected and autonomous vehicles depend on devices that process privacy-sensitive data, particularly AI-equipped roadside cameras used for applications such as violation detection. Face blurring and obfuscation leave individuals trackable through other features such as clothing. This paper introduces a privacy-preserving framework using feedback-based reinforcement learning and vision-language models to convert images into semantically equivalent textual descriptions, retaining scene-relevant information while preserving visual privacy. A hierarchical RL strategy iteratively refines the generated text for semantic accuracy and privacy. Evaluation shows Unique Word Count increasing by approximately 77% and Detail Density by around 50% relative to existing approaches.</p>
           <div class="pub-links">
             <a class="chip" href="https://arxiv.org/abs/2506.15854" target="_blank" rel="noopener noreferrer">arXiv:2506.15854</a>

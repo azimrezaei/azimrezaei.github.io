@@ -313,6 +313,15 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); }
 }
 .journals h3 { margin-bottom: 4px; }
 .journals .full { font-family: var(--sans); font-size: .84rem; color: var(--ink-3); margin: 0 0 9px; }
+/* ---------- publication method diagrams ---------- */
+.pub-fig { margin: 16px 0 0; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: #fff; }
+.pub-fig img { display: block; width: 100%; height: auto; }
+.pub-fig figcaption {
+  font-family: var(--sans); font-size: .8rem; line-height: 1.55; color: var(--ink-2);
+  padding: 10px 14px 11px; background: var(--paper-2); border-top: 1px solid var(--rule);
+}
+.pub-fig figcaption b { color: var(--ink); font-weight: 600; }
+
 .chip.metric { background: var(--paper-2); border-color: transparent; color: var(--ink-2); }
 .chip.metric b { color: var(--ink); font-weight: 600; }
 
